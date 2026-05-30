@@ -12,4 +12,9 @@ Minikube runs its own separate Docker daemon (inside the Minikube VM or containe
 ~~~
 eval $(minikube docker-env)
 ~~~
-This command temporarily switches your shell’s Docker client to talk to Minikube
+This command temporarily switches your shell’s Docker client to talk to Minikube's internal Docker.
+
+## Error 2 : type: LoadBalancer 
+##### Why : 
+
+## Solution :
